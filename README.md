@@ -1,31 +1,76 @@
-# Hola, soy Sr-Malvavisco
+<img src="assets/banner.png" alt="Sr-Malvavisco, portafolio de desarrollo full stack, diseño web e IA agéntica" width="100%">
 
-Desarrollador full stack. Trabajo con **Java y Spring Boot** en el backend, con **Astro y WordPress** en sitios web, y con **IA agéntica** como parte de mi forma de desarrollar. Este perfil reúne mi trabajo y mi recorrido; lo voy ampliando con cada proyecto nuevo.
+<br>
+
+Desarrollador full stack. Trabajo con **Java y Spring Boot** en el backend, con **Astro y WordPress** en sitios web y con **IA agéntica** como parte de mi forma de desarrollar. Aquí reúno mi trabajo y mi recorrido; lo amplío con cada proyecto nuevo.
+
+<br>
+
+## Rediseños web
+
+Ejercicios de rediseño en Astro y CSS de sitios reales. Son conceptuales y no oficiales: dirección visual, movimiento con propósito y diseño adaptable, conservando la paleta de cada marca.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/union-rediseno/"><img src="assets/union.png" alt="Unión" width="100%"></a>
+<br><b>Unión</b><br>
+Una sola página con recorrido guiado, modales y 3D.<br>
+<a href="https://sr-malvavisco.github.io/union-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/union-rediseno">Código</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/mq-express-rediseno/"><img src="assets/mq-express.png" alt="MQ Express" width="100%"></a>
+<br><b>MQ Express</b><br>
+La ruta como hilo: un auto que avanza con el scroll.<br>
+<a href="https://sr-malvavisco.github.io/mq-express-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/mq-express-rediseno">Código</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/devocionales-sistema/"><img src="assets/devocionales-sistema.png" alt="Devocionales" width="100%"></a>
+<br><b>Devocionales</b><br>
+Sitio público y panel de administración de demostración.<br>
+<a href="https://sr-malvavisco.github.io/devocionales-sistema/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/devocionales-sistema">Código</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/clinica-americana-rediseno/"><img src="assets/clinica-americana.png" alt="Clínica Americana de Juliaca" width="100%"></a>
+<br><b>Clínica Americana de Juliaca</b><br>
+Pulso ECG, línea de tiempo y buscador de especialidades.<br>
+<a href="https://sr-malvavisco.github.io/clinica-americana-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/clinica-americana-rediseno">Código</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/ammis-rediseno/"><img src="assets/ammis.png" alt="AMMIS" width="100%"></a>
+<br><b>AMMIS</b><br>
+Rediseño de sitio institucional.<br>
+<a href="https://sr-malvavisco.github.io/ammis-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/ammis-rediseno">Código</a>
+</td>
+<td width="50%" valign="middle" align="center">
+<sub>Próximamente<br>proyectos de IA y backend</sub>
+</td>
+</tr>
+</table>
+
+<br>
 
 ## Con qué trabajo
 
-| Área | Herramientas |
-|---|---|
-| Backend | Java, Spring Boot |
-| Sitios web | Astro, CSS, WordPress (Elementor) |
-| Desarrollo con IA | Claude Code, LLM, agentes con roles separados, desarrollo guiado por especificaciones y pruebas |
+![Java](https://img.shields.io/badge/Java-262626?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-262626?style=for-the-badge&logo=springboot&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-262626?style=for-the-badge&logo=astro&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-262626?style=for-the-badge&logo=wordpress&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-262626?style=for-the-badge&logo=css&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-262626?style=for-the-badge&logo=anthropic&logoColor=white)
+
+<br>
 
 ## Cómo desarrollo con IA
 
 Defino primero la especificación y cierro los puntos abiertos antes de pedir código. De ahí sale la arquitectura, de la arquitectura salen las pruebas y recién entonces se implementa. Quien implementa no es quien revisa.
 
-> Especificación, arquitectura, pruebas, implementación y revisión.
+**Especificación → arquitectura → pruebas → implementación → revisión**
 
-*Aquí iré sumando proyectos de IA y backend a medida que los publique.*
+<br>
 
-## Rediseños web
-
-Ejercicios de rediseño en Astro y CSS de sitios reales. Son conceptuales y no oficiales: practico dirección visual, movimiento con propósito y diseño adaptable, manteniendo la paleta de cada marca.
-
-| Proyecto | Concepto | Sitio | Código |
-|---|---|---|---|
-| Unión | Una sola página con recorrido guiado, modales y 3D | [Ver](https://sr-malvavisco.github.io/union-rediseno/) | [Repo](https://github.com/Sr-Malvavisco/union-rediseno) |
-| MQ Express | La ruta: un auto que avanza con el scroll | [Ver](https://sr-malvavisco.github.io/mq-express-rediseno/) | [Repo](https://github.com/Sr-Malvavisco/mq-express-rediseno) |
-| Devocionales | Sitio público y panel de administración de demostración | [Ver](https://sr-malvavisco.github.io/devocionales-sistema/) | [Repo](https://github.com/Sr-Malvavisco/devocionales-sistema) |
-| Clínica Americana de Juliaca | Pulso ECG, línea de tiempo y buscador de especialidades | [Ver](https://sr-malvavisco.github.io/clinica-americana-rediseno/) | [Repo](https://github.com/Sr-Malvavisco/clinica-americana-rediseno) |
-| AMMIS | Rediseño de sitio institucional | [Ver](https://sr-malvavisco.github.io/ammis-rediseno/) | [Repo](https://github.com/Sr-Malvavisco/ammis-rediseno) |
+<sub>Los proyectos de IA y backend se irán sumando a este perfil.</sub>
