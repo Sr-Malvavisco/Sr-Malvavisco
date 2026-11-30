@@ -46,9 +46,18 @@ Pulso ECG, línea de tiempo y buscador de especialidades.<br>
 Rediseño de sitio institucional.<br>
 <a href="https://sr-malvavisco.github.io/ammis-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/ammis-rediseno">Código</a>
 </td>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/cnag-express-rediseno/"><img src="assets/cnag-express.png" alt="CNAG Express" width="100%"></a>
+<br>CNAG Express<br>
+Un dial de 24 horas para elegir la salida entre Riobamba y Quito.<br>
+<a href="https://sr-malvavisco.github.io/cnag-express-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/cnag-express-rediseno">Código</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="middle" align="center">
 <sub>Próximamente<br>proyectos de IA y backend</sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
