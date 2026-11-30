@@ -54,10 +54,15 @@ Un dial de 24 horas para elegir la salida entre Riobamba y Quito.<br>
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/miranda-transvip-rediseno/"><img src="assets/miranda-transvip.png" alt="Miranda Transvip" width="100%"></a>
+<br>Miranda Transvip<br>
+Un interruptor entre viajar y enviar, y una calculadora de llegada.<br>
+<a href="https://sr-malvavisco.github.io/miranda-transvip-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/miranda-transvip-rediseno">Código</a>
+</td>
 <td width="50%" valign="middle" align="center">
 <sub>Próximamente<br>proyectos de IA y backend</sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
