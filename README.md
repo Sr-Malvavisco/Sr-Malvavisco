@@ -2,7 +2,7 @@
 
 <br>
 
-Desarrollador full stack. Trabajo con **Java y Spring Boot** en el backend, con **Astro y WordPress** en sitios web y con **IA agéntica** como parte de mi forma de desarrollar. Aquí reúno mi trabajo y mi recorrido; lo amplío con cada proyecto nuevo.
+Desarrollador full stack. Trabajo con Java y Spring Boot en el backend, con Astro y WordPress en sitios web y con IA agéntica como parte de mi forma de desarrollar. Aquí reúno mi trabajo y mi recorrido; lo amplío con cada proyecto nuevo.
 
 <br>
 
@@ -14,13 +14,13 @@ Ejercicios de rediseño en Astro y CSS de sitios reales. Son conceptuales y no o
 <tr>
 <td width="50%" valign="top">
 <a href="https://sr-malvavisco.github.io/union-rediseno/"><img src="assets/union.png" alt="Unión" width="100%"></a>
-<br><b>Unión</b><br>
+<br>Unión<br>
 Una sola página con recorrido guiado, modales y 3D.<br>
 <a href="https://sr-malvavisco.github.io/union-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/union-rediseno">Código</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://sr-malvavisco.github.io/mq-express-rediseno/"><img src="assets/mq-express.png" alt="MQ Express" width="100%"></a>
-<br><b>MQ Express</b><br>
+<br>MQ Express<br>
 La ruta como hilo: un auto que avanza con el scroll.<br>
 <a href="https://sr-malvavisco.github.io/mq-express-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/mq-express-rediseno">Código</a>
 </td>
@@ -28,13 +28,13 @@ La ruta como hilo: un auto que avanza con el scroll.<br>
 <tr>
 <td width="50%" valign="top">
 <a href="https://sr-malvavisco.github.io/devocionales-sistema/"><img src="assets/devocionales-sistema.png" alt="Devocionales" width="100%"></a>
-<br><b>Devocionales</b><br>
+<br>Devocionales<br>
 Sitio público y panel de administración de demostración.<br>
 <a href="https://sr-malvavisco.github.io/devocionales-sistema/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/devocionales-sistema">Código</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://sr-malvavisco.github.io/clinica-americana-rediseno/"><img src="assets/clinica-americana.png" alt="Clínica Americana de Juliaca" width="100%"></a>
-<br><b>Clínica Americana de Juliaca</b><br>
+<br>Clínica Americana de Juliaca<br>
 Pulso ECG, línea de tiempo y buscador de especialidades.<br>
 <a href="https://sr-malvavisco.github.io/clinica-americana-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/clinica-americana-rediseno">Código</a>
 </td>
@@ -42,7 +42,7 @@ Pulso ECG, línea de tiempo y buscador de especialidades.<br>
 <tr>
 <td width="50%" valign="top">
 <a href="https://sr-malvavisco.github.io/ammis-rediseno/"><img src="assets/ammis.png" alt="AMMIS" width="100%"></a>
-<br><b>AMMIS</b><br>
+<br>AMMIS<br>
 Rediseño de sitio institucional.<br>
 <a href="https://sr-malvavisco.github.io/ammis-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/ammis-rediseno">Código</a>
 </td>
@@ -69,7 +69,7 @@ Rediseño de sitio institucional.<br>
 
 Defino primero la especificación y cierro los puntos abiertos antes de pedir código. De ahí sale la arquitectura, de la arquitectura salen las pruebas y recién entonces se implementa. Quien implementa no es quien revisa.
 
-**Especificación → arquitectura → pruebas → implementación → revisión**
+Especificación → arquitectura → pruebas → implementación → revisión
 
 <br>
 
