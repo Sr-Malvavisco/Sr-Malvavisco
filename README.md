@@ -96,10 +96,15 @@ Una barra olímpica en la cabecera que se carga de discos mientras lees, y un re
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/faro-ministerio-rediseno/"><img src="assets/faro-ministerio.png" alt="Faro de Avivamiento" width="100%"></a>
+<br>Faro de Avivamiento<br>
+Un faro cuyo haz recorre un mapa de puntos y enciende las regiones que eliges. Nombre y marca ficticios.<br>
+<a href="https://sr-malvavisco.github.io/faro-ministerio-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/faro-ministerio-rediseno">Código</a>
+</td>
 <td width="50%" valign="middle" align="center">
 <sub>Próximamente<br>proyectos de IA y backend</sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
