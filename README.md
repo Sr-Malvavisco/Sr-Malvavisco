@@ -88,9 +88,18 @@ El sitio toma el color del sabor, y al cambiar explota un chorro de líquido.<br
 Una lámpara que es el carrito: cada pieza se pega y cuelga de ella como un sticker.<br>
 <a href="https://sr-malvavisco.github.io/pediatriland-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/pediatriland-rediseno">Código</a>
 </td>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/golf-gym-rediseno/"><img src="assets/golf-gym.png" alt="Golf Gym" width="100%"></a>
+<br>Golf Gym<br>
+Una barra olímpica en la cabecera que se carga de discos mientras lees, y un reto para demostrar tu récord.<br>
+<a href="https://sr-malvavisco.github.io/golf-gym-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/golf-gym-rediseno">Código</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="middle" align="center">
 <sub>Próximamente<br>proyectos de IA y backend</sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
