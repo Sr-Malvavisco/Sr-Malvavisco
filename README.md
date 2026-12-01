@@ -60,9 +60,18 @@ Un dial de 24 horas para elegir la salida entre Riobamba y Quito.<br>
 Un interruptor entre viajar y enviar, y una calculadora de llegada.<br>
 <a href="https://sr-malvavisco.github.io/miranda-transvip-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/miranda-transvip-rediseno">Código</a>
 </td>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/kusa-rediseno/"><img src="assets/kusa.png" alt="Kusa Restaurante Brasero" width="100%"></a>
+<br>Kusa Restaurante Brasero<br>
+Una brasa que sigue el scroll y una carta que se pide desde la mesa, con el plato en 3D.<br>
+<a href="https://sr-malvavisco.github.io/kusa-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/kusa-rediseno">Código</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="middle" align="center">
 <sub>Próximamente<br>proyectos de IA y backend</sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
