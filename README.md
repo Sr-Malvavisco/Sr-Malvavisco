@@ -74,9 +74,18 @@ Una brasa que sigue el scroll y una carta que se pide desde la mesa, con el plat
 Una cancha de césped que se pisa con el puntero y un comparador de hilos.<br>
 <a href="https://sr-malvavisco.github.io/stargrass-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/stargrass-rediseno">Código</a>
 </td>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/fibra-fruit-rediseno/"><img src="assets/fibra-fruit.png" alt="Fibra Frut" width="100%"></a>
+<br>Fibra Frut<br>
+El sitio toma el color del sabor, y al cambiar explota un chorro de líquido.<br>
+<a href="https://sr-malvavisco.github.io/fibra-fruit-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/fibra-fruit-rediseno">Código</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="middle" align="center">
 <sub>Próximamente<br>proyectos de IA y backend</sub>
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
