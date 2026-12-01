@@ -82,10 +82,15 @@ El sitio toma el color del sabor, y al cambiar explota un chorro de líquido.<br
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/pediatriland-rediseno/"><img src="assets/pediatriland.png" alt="Pediatriland" width="100%"></a>
+<br>Pediatriland<br>
+Una lámpara que es el carrito: cada pieza se pega y cuelga de ella como un sticker.<br>
+<a href="https://sr-malvavisco.github.io/pediatriland-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/pediatriland-rediseno">Código</a>
+</td>
 <td width="50%" valign="middle" align="center">
 <sub>Próximamente<br>proyectos de IA y backend</sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
