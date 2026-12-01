@@ -68,10 +68,15 @@ Una brasa que sigue el scroll y una carta que se pide desde la mesa, con el plat
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://sr-malvavisco.github.io/stargrass-rediseno/"><img src="assets/stargrass.png" alt="Star Grass" width="100%"></a>
+<br>Star Grass<br>
+Una cancha de césped que se pisa con el puntero y un comparador de hilos.<br>
+<a href="https://sr-malvavisco.github.io/stargrass-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/stargrass-rediseno">Código</a>
+</td>
 <td width="50%" valign="middle" align="center">
 <sub>Próximamente<br>proyectos de IA y backend</sub>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
