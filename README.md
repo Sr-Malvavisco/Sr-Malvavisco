@@ -102,7 +102,15 @@ Una barra olímpica en la cabecera que se carga de discos mientras lees, y un re
 Un faro cuyo haz recorre un mapa de puntos y enciende las regiones que eliges. Nombre y marca ficticios.<br>
 <a href="https://faro-ministerio-rediseno.pages.dev/">Sitio</a>
 </td>
-<td width="50%" valign="middle" align="center">
+<td width="50%" valign="top">
+<a href="https://malva-panel.pages.dev/"><img src="assets/malva-panel.png" alt="Malva" width="100%"></a>
+<br>Malva<br>
+Un panel de reportes en React: un sol recorre el arco del encabezado y las cifras ruedan al cambiar de periodo.<br>
+<a href="https://malva-panel.pages.dev/">Sitio</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 <sub>Próximamente<br>proyectos de IA y backend</sub>
 </td>
 </tr>
@@ -115,6 +123,7 @@ Un faro cuyo haz recorre un mapa de puntos y enciende las regiones que eliges. N
 ![Java](https://img.shields.io/badge/Java-262626?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-262626?style=for-the-badge&logo=springboot&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-262626?style=for-the-badge&logo=astro&logoColor=white)
+![React](https://img.shields.io/badge/React-262626?style=for-the-badge&logo=react&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-262626?style=for-the-badge&logo=wordpress&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-262626?style=for-the-badge&logo=css&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-262626?style=for-the-badge&logo=anthropic&logoColor=white)
