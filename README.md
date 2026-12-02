@@ -75,10 +75,10 @@ Una cancha de césped que se pisa con el puntero y un comparador de hilos.<br>
 <a href="https://stargrass-rediseno.pages.dev/">Sitio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://fibra-fruit-rediseno.pages.dev/"><img src="assets/fibra-fruit.png" alt="Fibra Frut" width="100%"></a>
-<br>Fibra Frut<br>
+<a href="https://nectar-alba.pages.dev/"><img src="assets/nectar-alba.png" alt="Néctar Alba" width="100%"></a>
+<br>Néctar Alba<br>
 El sitio toma el color del sabor, y al cambiar explota un chorro de líquido.<br>
-<a href="https://fibra-fruit-rediseno.pages.dev/">Sitio</a>
+<a href="https://nectar-alba.pages.dev/">Sitio</a>
 </td>
 </tr>
 <tr>
