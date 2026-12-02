@@ -132,9 +132,9 @@ Un panel de reportes en React: un sol recorre el arco del encabezado y las cifra
 
 ## Cómo desarrollo con IA
 
-Defino primero la especificación y cierro los puntos abiertos antes de pedir código. De ahí sale la arquitectura, de la arquitectura salen las pruebas y recién entonces se implementa. Quien implementa no es quien revisa.
+Trabajo con Organic Driven Development (ODD): exploro el código y los requisitos antes de escribir, defino las pruebas primero y ajusto las verificaciones al riesgo del cambio. Un cambio pequeño no lleva documentación extra; uno grande tiene su especificación. Quien implementa no es quien revisa.
 
-Especificación → arquitectura → pruebas → implementación → revisión
+Exploración → especificación (según el riesgo) → pruebas → implementación → revisión
 
 <br>
 
