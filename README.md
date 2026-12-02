@@ -89,10 +89,10 @@ Una lámpara que es el carrito: cada pieza se pega y cuelga de ella como un stic
 <a href="https://pediatriland-rediseno.pages.dev/">Sitio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://golf-gym-rediseno.pages.dev/"><img src="assets/golf-gym.png" alt="Golf Gym" width="100%"></a>
-<br>Golf Gym<br>
+<a href="https://hierro-norte.pages.dev/"><img src="assets/hierro-norte.png" alt="Hierro Norte" width="100%"></a>
+<br>Hierro Norte<br>
 Una barra olímpica en la cabecera que se carga de discos mientras lees, y un reto para demostrar tu récord.<br>
-<a href="https://golf-gym-rediseno.pages.dev/">Sitio</a>
+<a href="https://hierro-norte.pages.dev/">Sitio</a>
 </td>
 </tr>
 <tr>
