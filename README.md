@@ -13,94 +13,94 @@ Ejercicios de rediseño en Astro y CSS de sitios reales. Son conceptuales y no o
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/union-rediseno/"><img src="assets/union.png" alt="Unión" width="100%"></a>
+<a href="https://union-rediseno.pages.dev/"><img src="assets/union.png" alt="Unión" width="100%"></a>
 <br>Unión<br>
 Una sola página con recorrido guiado, modales y 3D.<br>
-<a href="https://sr-malvavisco.github.io/union-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/union-rediseno">Código</a>
+<a href="https://union-rediseno.pages.dev/">Sitio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/mq-express-rediseno/"><img src="assets/mq-express.png" alt="MQ Express" width="100%"></a>
+<a href="https://mq-express-rediseno.pages.dev/"><img src="assets/mq-express.png" alt="MQ Express" width="100%"></a>
 <br>MQ Express<br>
 La ruta como hilo: un auto que avanza con el scroll.<br>
-<a href="https://sr-malvavisco.github.io/mq-express-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/mq-express-rediseno">Código</a>
+<a href="https://mq-express-rediseno.pages.dev/">Sitio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/devocionales-sistema/"><img src="assets/devocionales-sistema.png" alt="Devocionales" width="100%"></a>
+<a href="https://devocionales-sistema.pages.dev/"><img src="assets/devocionales-sistema.png" alt="Devocionales" width="100%"></a>
 <br>Devocionales<br>
 Sitio público y panel de administración de demostración.<br>
-<a href="https://sr-malvavisco.github.io/devocionales-sistema/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/devocionales-sistema">Código</a>
+<a href="https://devocionales-sistema.pages.dev/">Sitio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/clinica-americana-rediseno/"><img src="assets/clinica-americana.png" alt="Clínica Americana de Juliaca" width="100%"></a>
+<a href="https://clinica-americana-rediseno.pages.dev/"><img src="assets/clinica-americana.png" alt="Clínica Americana de Juliaca" width="100%"></a>
 <br>Clínica Americana de Juliaca<br>
 Pulso ECG, línea de tiempo y buscador de especialidades.<br>
-<a href="https://sr-malvavisco.github.io/clinica-americana-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/clinica-americana-rediseno">Código</a>
+<a href="https://clinica-americana-rediseno.pages.dev/">Sitio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/ammis-rediseno/"><img src="assets/ammis.png" alt="AMMIS" width="100%"></a>
+<a href="https://ammis-rediseno.pages.dev/"><img src="assets/ammis.png" alt="AMMIS" width="100%"></a>
 <br>AMMIS<br>
 Rediseño de sitio institucional.<br>
-<a href="https://sr-malvavisco.github.io/ammis-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/ammis-rediseno">Código</a>
+<a href="https://ammis-rediseno.pages.dev/">Sitio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/cnag-express-rediseno/"><img src="assets/cnag-express.png" alt="CNAG Express" width="100%"></a>
+<a href="https://cnag-express-rediseno.pages.dev/"><img src="assets/cnag-express.png" alt="CNAG Express" width="100%"></a>
 <br>CNAG Express<br>
 Un dial de 24 horas para elegir la salida entre Riobamba y Quito.<br>
-<a href="https://sr-malvavisco.github.io/cnag-express-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/cnag-express-rediseno">Código</a>
+<a href="https://cnag-express-rediseno.pages.dev/">Sitio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/miranda-transvip-rediseno/"><img src="assets/miranda-transvip.png" alt="Miranda Transvip" width="100%"></a>
+<a href="https://miranda-transvip-rediseno.pages.dev/"><img src="assets/miranda-transvip.png" alt="Miranda Transvip" width="100%"></a>
 <br>Miranda Transvip<br>
 Un interruptor entre viajar y enviar, y una calculadora de llegada.<br>
-<a href="https://sr-malvavisco.github.io/miranda-transvip-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/miranda-transvip-rediseno">Código</a>
+<a href="https://miranda-transvip-rediseno.pages.dev/">Sitio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/kusa-rediseno/"><img src="assets/kusa.png" alt="Kusa Restaurante Brasero" width="100%"></a>
+<a href="https://kusa-rediseno.pages.dev/"><img src="assets/kusa.png" alt="Kusa Restaurante Brasero" width="100%"></a>
 <br>Kusa Restaurante Brasero<br>
 Una brasa que sigue el scroll y una carta que se pide desde la mesa, con el plato en 3D.<br>
-<a href="https://sr-malvavisco.github.io/kusa-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/kusa-rediseno">Código</a>
+<a href="https://kusa-rediseno.pages.dev/">Sitio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/stargrass-rediseno/"><img src="assets/stargrass.png" alt="Star Grass" width="100%"></a>
+<a href="https://stargrass-rediseno.pages.dev/"><img src="assets/stargrass.png" alt="Star Grass" width="100%"></a>
 <br>Star Grass<br>
 Una cancha de césped que se pisa con el puntero y un comparador de hilos.<br>
-<a href="https://sr-malvavisco.github.io/stargrass-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/stargrass-rediseno">Código</a>
+<a href="https://stargrass-rediseno.pages.dev/">Sitio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/fibra-fruit-rediseno/"><img src="assets/fibra-fruit.png" alt="Fibra Frut" width="100%"></a>
+<a href="https://fibra-fruit-rediseno.pages.dev/"><img src="assets/fibra-fruit.png" alt="Fibra Frut" width="100%"></a>
 <br>Fibra Frut<br>
 El sitio toma el color del sabor, y al cambiar explota un chorro de líquido.<br>
-<a href="https://sr-malvavisco.github.io/fibra-fruit-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/fibra-fruit-rediseno">Código</a>
+<a href="https://fibra-fruit-rediseno.pages.dev/">Sitio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/pediatriland-rediseno/"><img src="assets/pediatriland.png" alt="Pediatriland" width="100%"></a>
+<a href="https://pediatriland-rediseno.pages.dev/"><img src="assets/pediatriland.png" alt="Pediatriland" width="100%"></a>
 <br>Pediatriland<br>
 Una lámpara que es el carrito: cada pieza se pega y cuelga de ella como un sticker.<br>
-<a href="https://sr-malvavisco.github.io/pediatriland-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/pediatriland-rediseno">Código</a>
+<a href="https://pediatriland-rediseno.pages.dev/">Sitio</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/golf-gym-rediseno/"><img src="assets/golf-gym.png" alt="Golf Gym" width="100%"></a>
+<a href="https://golf-gym-rediseno.pages.dev/"><img src="assets/golf-gym.png" alt="Golf Gym" width="100%"></a>
 <br>Golf Gym<br>
 Una barra olímpica en la cabecera que se carga de discos mientras lees, y un reto para demostrar tu récord.<br>
-<a href="https://sr-malvavisco.github.io/golf-gym-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/golf-gym-rediseno">Código</a>
+<a href="https://golf-gym-rediseno.pages.dev/">Sitio</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sr-malvavisco.github.io/faro-ministerio-rediseno/"><img src="assets/faro-ministerio.png" alt="Faro de Avivamiento" width="100%"></a>
+<a href="https://faro-ministerio-rediseno.pages.dev/"><img src="assets/faro-ministerio.png" alt="Faro de Avivamiento" width="100%"></a>
 <br>Faro de Avivamiento<br>
 Un faro cuyo haz recorre un mapa de puntos y enciende las regiones que eliges. Nombre y marca ficticios.<br>
-<a href="https://sr-malvavisco.github.io/faro-ministerio-rediseno/">Sitio</a> · <a href="https://github.com/Sr-Malvavisco/faro-ministerio-rediseno">Código</a>
+<a href="https://faro-ministerio-rediseno.pages.dev/">Sitio</a>
 </td>
 <td width="50%" valign="middle" align="center">
 <sub>Próximamente<br>proyectos de IA y backend</sub>
